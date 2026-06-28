@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrollgoblin — Support</title>
+<style>
+  :root { --indigo:#5856d7; --violet:#7e5bef; --gold:#dcb04a; --ink:#2e2452; }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color:#1c1830; background: linear-gradient(160deg, var(--indigo), var(--violet)); min-height:100vh;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 22px 80px; }
+  .card { background:#fff; border-radius:20px; padding: 32px 28px; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+  h1 { color: var(--ink); font-size: 1.9rem; margin: 0 0 4px; }
+  h2 { color: var(--ink); font-size: 1.15rem; margin: 28px 0 6px; }
+  a { color: var(--indigo); }
+  .brand { display:flex; align-items:center; gap:10px; color:#fff; margin-bottom:22px; font-weight:700; font-size:1.25rem; }
+  .dot { width:14px;height:14px;border-radius:4px;background:var(--gold); }
+  .email { display:inline-block; margin-top:6px; font-weight:600; }
+  footer { color: rgba(255,255,255,.85); text-align:center; margin-top:26px; font-size:.9rem; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span> Scrollgoblin</div>
+    <div class="card">
+      <h1>Support</h1>
+      <p>Need help, found a bug, or have a feature idea? The goblin is listening.</p>
+      <p>Email <a class="email" href="mailto:alurivinay@gmail.com">alurivinay@gmail.com</a> and we'll get back to you.</p>
+
+      <h2>Common questions</h2>
+
+      <h2>The block isn't appearing</h2>
+      <p>Make sure you granted Screen Time permission during setup, and that you've selected at least one app to monitor and set a daily limit. If you restarted your phone, open Scrollgoblin once so it can re-arm its schedules.</p>
+
+      <h2>How do I stop blocking an app?</h2>
+      <p>Open Scrollgoblin &rarr; Settings to change your monitored apps, daily limit, quiet hours, or morning block. You can also turn off Scrollgoblin entirely in <strong>iOS Settings &rarr; Screen Time</strong> at any time.</p>
+
+      <h2>Why can't Scrollgoblin show which app I'm blocking?</h2>
+      <p>By Apple's design, Scrollgoblin only receives opaque tokens for the apps you choose — it never learns their names or what you do inside them. That's a privacy feature, not a bug.</p>
+
+      <h2>Is my data collected?</h2>
+      <p>No. Everything stays on your device. See our <a href="index.html">Privacy Policy</a>.</p>
+    </div>
+    <footer>&copy; 2026 Scrollgoblin &middot; <a href="index.html" style="color:#fff">Privacy Policy</a></footer>
+  </div>
+</body>
+</html>
